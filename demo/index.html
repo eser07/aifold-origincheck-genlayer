@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>AIFOLD OriginCheck · Local demo</title><link rel="stylesheet" href="/origincheck.css">
+<style>body{background:#080e19;margin:0;padding:16px}.notice{max-width:760px;margin:12px auto;padding:16px;box-sizing:border-box;background:#ffe4a6;color:#282117;font:16px/1.5 system-ui;border-radius:12px}</style></head>
+<body><aside class="notice"><strong>LOCAL DEMO · FICTIONAL EVIDENCE</strong><br>No GenLayer verification or transaction occurs here. This is a preview of the integration flow, not a real project assessment.</aside>
+<main class="aifold-origincheck"><h1>AIFOLD OriginCheck</h1><p>Official-source check · interface preview</p>
+<form id="demo-form"><label>Project<input value="DEMO Project — fictional fixture" readonly></label>
+<label>Declared network<input value="Ethereum · ID 1" readonly></label>
+<label>Token address<input value="0x1212121212121212121212121212121212121212" readonly></label>
+<label>Queried website<input value="https://example.org/claim" readonly></label>
+<label>Social link<input value="https://x.com/fictional_demo" readonly></label>
+<button id="submit" type="submit">Run fictional example</button></form>
+<article id="result" aria-live="polite" hidden></article><p>The production component is in <code>web/OriginCheck.tsx</code> and is disabled by default.</p></main>
+<script type="module">
+const form=document.querySelector('#demo-form'), output=document.querySelector('#result'), button=document.querySelector('#submit');
+form.addEventListener('submit',async event=>{
+  event.preventDefault();button.disabled=true;output.hidden=false;output.replaceChildren();
+  const title=document.createElement('h2');title.textContent='DEMO — pending';output.append(title);
+  try{
+    const r=await fetch('/api/demo-origincheck',{method:'POST',headers:{'Content-Type':'application/json','Idempotency-Key':crypto.randomUUID()},
+      body:JSON.stringify({projectId:'demo',targetChainId:1,tokenAddress:'0x1212121212121212121212121212121212121212',targetUrl:'https://example.org/claim',socialUrl:'https://x.com/fictional_demo'})});
+    const job=await r.json();if(!r.ok)throw Error();
+    const response=await fetch('/api/demo-origincheck?jobId='+encodeURIComponent(job.jobId)),data=await response.json();
+    if(!response.ok)throw Error();title.textContent=data.card.label;
+    for(const e of data.card.evidence){const quote=document.createElement('blockquote');quote.textContent=e.quote;output.append(quote);}
+    const disclaimer=document.createElement('p');disclaimer.textContent=data.card.disclaimer;output.append(disclaimer);
+    const note=document.createElement('p');note.textContent='No transaction was sent. Every source and token in this example is fictional.';output.append(note);
+  }catch{title.textContent='Local demo unavailable';}finally{button.disabled=false;}
+});
+</script></body></html>

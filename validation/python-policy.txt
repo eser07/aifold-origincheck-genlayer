@@ -1,0 +1,12 @@
+test_canonical_protocol (__main__.PolicyTests.test_canonical_protocol) ... ok
+test_contradiction_and_retirement_need_corresponding_evidence (__main__.PolicyTests.test_contradiction_and_retirement_need_corresponding_evidence) ... ok
+test_grounded_positive_quote (__main__.PolicyTests.test_grounded_positive_quote) ... ok
+test_hallucinated_and_unknown_evidence (__main__.PolicyTests.test_hallucinated_and_unknown_evidence) ... ok
+test_invalid_model_shape_and_repeated_source (__main__.PolicyTests.test_invalid_model_shape_and_repeated_source) ... ok
+test_missing_evidence_is_not_match_or_fraud (__main__.PolicyTests.test_missing_evidence_is_not_match_or_fraud) ... ok
+test_urls (__main__.PolicyTests.test_urls) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.005s
+
+OK

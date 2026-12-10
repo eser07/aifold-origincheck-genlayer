@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-12-10T16:24:09.840Z",
+  "endpoint": "https://studio.genlayer.com/api",
+  "sourceSha256": "de109b5fffc025e4a92c15ab9e402e79b1e9881635d28f302bbd877495f59257",
+  "feesSpent": "0",
+  "transactionSent": false,
+  "chainId": 61999,
+  "schema": {
+    "ctor": {
+      "params": [
+        [
+          "writer",
+          "string"
+        ]
+      ],
+      "kwparams": {}
+    },
+    "methods": {
+      "get_project": {
+        "params": [
+          [
+            "project_id",
+            "string"
+          ],
+          [
+            "version",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "string"
+      },
+      "get_result": {
+        "params": [
+          [
+            "request_id",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": true,
+        "ret": "string"
+      },
+      "register_project": {
+        "params": [
+          [
+            "project_json",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "null",
+        "payable": false
+      },
+      "verify": {
+        "params": [
+          [
+            "request_json",
+            "string"
+          ]
+        ],
+        "kwparams": {},
+        "readonly": false,
+        "ret": "string",
+        "payable": false
+      }
+    }
+  },
+  "schemaPassed": true,
+  "constructor": "00",
+  "constructorPassed": true,
+  "fullConsensusTested": false
+}

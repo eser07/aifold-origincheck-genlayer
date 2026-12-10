@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-10T16:28:15.083Z",
+  "sourceSha256": "de109b5fffc025e4a92c15ab9e402e79b1e9881635d28f302bbd877495f59257",
+  "checks": [
+    {
+      "name": "node-tests",
+      "passed": true,
+      "exitCode": 0,
+      "tests": 24
+    },
+    {
+      "name": "typescript",
+      "passed": true,
+      "exitCode": 0
+    },
+    {
+      "name": "python-policy",
+      "passed": true,
+      "exitCode": 0
+    }
+  ],
+  "networkTransactionSent": false,
+  "fullConsensusTested": false,
+  "liveAifoldIntegrated": false,
+  "builderSubmitted": false,
+  "argueRewardChecked": false
+}

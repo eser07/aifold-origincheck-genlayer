@@ -1,0 +1,154 @@
+TAP version 13
+# Subtest: adapter uses real SDK calldata codec and success predicate; reads FINAL state
+ok 1 - adapter uses real SDK calldata codec and success predicate; reads FINAL state
+  ---
+  duration_ms: 1.8817
+  type: 'test'
+  ...
+# Subtest: finalized execution failure is rejected
+ok 2 - finalized execution failure is rejected
+  ---
+  duration_ms: 0.2621
+  type: 'test'
+  ...
+# Subtest: Studio persisted calldata shape is decoded with the pinned SDK
+ok 3 - Studio persisted calldata shape is decoded with the pinned SDK
+  ---
+  duration_ms: 0.3988
+  type: 'test'
+  ...
+# Subtest: accepted is pending; projected finalization never substitutes for stored finality
+ok 4 - accepted is pending; projected finalization never substitutes for stored finality
+  ---
+  duration_ms: 0.2244
+  type: 'test'
+  ...
+# Subtest: another tx, contract, method or query is rejected
+ok 5 - another tx, contract, method or query is rejected
+  ---
+  duration_ms: 0.4392
+  type: 'test'
+  ...
+# Subtest: wrong RPC network prevents reads and writes
+ok 6 - wrong RPC network prevents reads and writes
+  ---
+  duration_ms: 0.5577
+  type: 'test'
+  ...
+# Subtest: local demo runs on loopback, labels fictional results and exposes no fake transaction
+ok 7 - local demo runs on loopback, labels fictional results and exposes no fake transaction
+  ---
+  duration_ms: 148.141
+  type: 'test'
+  ...
+# Subtest: canonical query binds network, address, source version, social and a fresh observation
+ok 8 - canonical query binds network, address, source version, social and a fresh observation
+  ---
+  duration_ms: 1.3054
+  type: 'test'
+  ...
+# Subtest: rejects URL tricks, private literals and query/fragment links
+ok 9 - rejects URL tricks, private literals and query/fragment links
+  ---
+  duration_ms: 0.9601
+  type: 'test'
+  ...
+# Subtest: rejects unknown projects, unsupported networks and user-supplied source lists
+ok 10 - rejects unknown projects, unsupported networks and user-supplied source lists
+  ---
+  duration_ms: 0.4356
+  type: 'test'
+  ...
+# Subtest: grounded finalized result becomes a limited claim assessment
+ok 11 - grounded finalized result becomes a limited claim assessment
+  ---
+  duration_ms: 0.7261
+  type: 'test'
+  ...
+# Subtest: mismatched result identity, network, target or registry fails closed
+ok 12 - mismatched result identity, network, target or registry fails closed
+  ---
+  duration_ms: 0.2643
+  type: 'test'
+  ...
+# Subtest: unknown source, altered quote, repeated source and unsupported verdict fail closed
+ok 13 - unknown source, altered quote, repeated source and unsupported verdict fail closed
+  ---
+  duration_ms: 0.2832
+  type: 'test'
+  ...
+# Subtest: old or future evidence expires; insufficient evidence does not become a fraud verdict
+ok 14 - old or future evidence expires; insufficient evidence does not become a fraud verdict
+  ---
+  duration_ms: 0.164
+  type: 'test'
+  ...
+# Subtest: Telegram escapes untrusted text and adds no wallet or target link button
+ok 15 - Telegram escapes untrusted text and adds no wallet or target link button
+  ---
+  duration_ms: 0.2783
+  type: 'test'
+  ...
+# Subtest: feature defaults off and performs no network request
+ok 16 - feature defaults off and performs no network request
+  ---
+  duration_ms: 1.114
+  type: 'test'
+  ...
+# Subtest: concurrent retries reserve once and submit one write
+ok 17 - concurrent retries reserve once and submit one write
+  ---
+  duration_ms: 2.2713
+  type: 'test'
+  ...
+# Subtest: changed input with same key is a conflict
+ok 18 - changed input with same key is a conflict
+  ---
+  duration_ms: 0.7748
+  type: 'test'
+  ...
+# Subtest: different users cannot read each other’s jobs
+ok 19 - different users cannot read each other’s jobs
+  ---
+  duration_ms: 0.4889
+  type: 'test'
+  ...
+# Subtest: final result is bound to reserved query and returned without wallet authorization
+ok 20 - final result is bound to reserved query and returned without wallet authorization
+  ---
+  duration_ms: 1.2118
+  type: 'test'
+  ...
+# Subtest: accepted, appealable and provider errors never become verified cards
+ok 21 - accepted, appealable and provider errors never become verified cards
+  ---
+  duration_ms: 0.4474
+  type: 'test'
+  ...
+# Subtest: uncertain send is retained and retry never sends again
+ok 22 - uncertain send is retained and retry never sends again
+  ---
+  duration_ms: 0.4527
+  type: 'test'
+  ...
+# Subtest: registry mismatch and quota stop writes before submission
+ok 23 - registry mismatch and quota stop writes before submission
+  ---
+  duration_ms: 0.5832
+  type: 'test'
+  ...
+# Subtest: HTTP requires server auth, enforces same origin and bounds streamed body
+ok 24 - HTTP requires server auth, enforces same origin and bounds streamed body
+  ---
+  duration_ms: 6.1406
+  type: 'test'
+  ...
+1..24
+# tests 24
+# suites 0
+# pass 24
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 895.3057

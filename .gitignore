@@ -1,0 +1,15 @@
+node_modules/
+.tools/
+.secrets/
+.env
+.env.*
+!.env.example
+.data/
+__pycache__/
+.pytest_cache/
+*.pyc
+*.key
+*.pem
+*.enc
+*.log
+dist/

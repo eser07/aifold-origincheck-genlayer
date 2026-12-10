@@ -1,0 +1,13 @@
+{
+  "tool": "genvm-linter",
+  "toolVersion": "0.11.1rc2",
+  "genvmVersion": "v0.6.0-rc14",
+  "sourceSha256": "de109b5fffc025e4a92c15ab9e402e79b1e9881635d28f302bbd877495f59257",
+  "result": {
+    "ok": true,
+    "lint": { "ok": true, "passed": 3 },
+    "validate": { "ok": true, "contract": "OriginCheck", "methods": 4,
+      "view_methods": 2, "write_methods": 2, "ctor_params": 1 }
+  },
+  "fullConsensusTested": false
+}

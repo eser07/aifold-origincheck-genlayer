@@ -1,0 +1,195 @@
+{
+  "repository": "https://github.com/eser07/aifold-origincheck-genlayer",
+  "version": "0.2.0",
+  "stage": "development-candidate",
+  "files": [
+    {
+      "path": ".env.example",
+      "sha256": "8542002f7a895ecf2f31e9b70ef13cd9bbb836edff585ff52756b4023ba1500c"
+    },
+    {
+      "path": ".gitignore",
+      "sha256": "9ea182cfc0696d028dd6ef8f38be65a62f59d3037e0c1f3625ffc181105d2883"
+    },
+    {
+      "path": "ABACUS-START-HERE.md",
+      "sha256": "ac094f0220178580417f1249cf87702520d42131ffde3ec9ad3a1a7d6ddf0977"
+    },
+    {
+      "path": "config/registry.json",
+      "sha256": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+    },
+    {
+      "path": "contracts/origincheck.py",
+      "sha256": "de109b5fffc025e4a92c15ab9e402e79b1e9881635d28f302bbd877495f59257"
+    },
+    {
+      "path": "db/postgres.sql",
+      "sha256": "68cd01e0dc867713535d96b0da97ff79ea6c365e9944a430f568e7caa9bb318f"
+    },
+    {
+      "path": "demo/index.html",
+      "sha256": "1dc79d5145af256d67ec5c2c6110165dd900533ac9aaf35782fca087f91e0a4e"
+    },
+    {
+      "path": "docs/ABACUS-INSTRUCTIONS-TR.md",
+      "sha256": "3c7920e016a3091b47d860cd696c87d2bd06eb637e76fe406a3d821796bb140b"
+    },
+    {
+      "path": "docs/ARCHITECTURE.md",
+      "sha256": "42d8b32d320a9793c6946448a711c25cf9a8d0b8f3cdc30024ce2cc3da453090"
+    },
+    {
+      "path": "docs/BUILDER-SUBMISSION-DRAFT.md",
+      "sha256": "7d4fdd2bc37062b484572dc0d1b5913e2678b9af8c04efdd405a7c046e86affd"
+    },
+    {
+      "path": "docs/DEPLOYMENT.md",
+      "sha256": "d6e8e4a69284d8d71b4af1821b4ce0c2e4037421aacbccd3c0d2abaf9390b4b9"
+    },
+    {
+      "path": "docs/PROMO-DRAFT.md",
+      "sha256": "b994d368c9c7374c1e9005ae198501c2afc7a231386a52924bad441522008137"
+    },
+    {
+      "path": "docs/RELEASE-GATES.md",
+      "sha256": "1e205749d3dbd481f258a21613be35c6973b6e57c04a9d1ffb188d3607817089"
+    },
+    {
+      "path": "docs/SOURCES.md",
+      "sha256": "3aa3b3bcfcb26cab9996edd0f33b39b3fa8ddfb985426c3817956182828f07d1"
+    },
+    {
+      "path": "package-lock.json",
+      "sha256": "378aa817ad4fc620b41d66adaff5b5dd8802061b76862fd8ce86cda97991680a"
+    },
+    {
+      "path": "package.json",
+      "sha256": "5301c39f28b459c3528e4feb0ce18702327532dd722c3a71f0e1f6b9e5c1bde0"
+    },
+    {
+      "path": "README.md",
+      "sha256": "32337f3a80a0af4b0ea57ae4e73c2588e79bb0770b3c7f9648947d9413acd85d"
+    },
+    {
+      "path": "requirements-dev.txt",
+      "sha256": "48b858dc35fec6e5db6554a063a26fb5f69aede106f3cb9386e0298a2f648553"
+    },
+    {
+      "path": "scripts/bootstrap-python.mjs",
+      "sha256": "af54383fcca61d4b9a6cb9f551be76e1de3889f67b443ba0edb9076ac9397365"
+    },
+    {
+      "path": "scripts/check-studio.mjs",
+      "sha256": "c41a4b6e493c55cf58f230fd376397bf3812606298ca45abb3410171664e9dd0"
+    },
+    {
+      "path": "scripts/demo-server.mjs",
+      "sha256": "9fe748777f25955d82f3a598ad2e203619110dcaf22f9cb76f877d3191bf753d"
+    },
+    {
+      "path": "scripts/run-direct-local.py",
+      "sha256": "a8ce302cef04d3cf4d7d66a4147370221ad7d1edf0e548403a2efb83c8d0c440"
+    },
+    {
+      "path": "scripts/validate-local.mjs",
+      "sha256": "56585d4f38ba30252dd341a6e167e992cb2db5d802701ceb631b54e1a45295e8"
+    },
+    {
+      "path": "src/genlayer-adapter.mjs",
+      "sha256": "841d522bb44280718436ca33763b468f9dfdc7e3db7298896799eee0806c68ec"
+    },
+    {
+      "path": "src/http-handler.mjs",
+      "sha256": "f1536b677141e6d5885cdb847a7824f6792aa645125cdc15da99e316cf70e7b5"
+    },
+    {
+      "path": "src/postgres-jobs.mjs",
+      "sha256": "8b57dddfdbc7d28f443fa1e072fe395ba8ba36eb9f23f384e224a525a716bdc3"
+    },
+    {
+      "path": "src/protocol.mjs",
+      "sha256": "49f10992e91cadd99a9e7f106cb98a78f1a3d818ff98ce9be4ff236a313621d4"
+    },
+    {
+      "path": "src/service.mjs",
+      "sha256": "3ae3a67e2be14e96134a4c03b89fab99294c342e576ae8087f52c6dca16ed099"
+    },
+    {
+      "path": "src/telegram-card.mjs",
+      "sha256": "b5830e2ac53054d5defbb55544f2463bd0d358e0928dff4ac691d41b6aa4d196"
+    },
+    {
+      "path": "tests/adapter.test.mjs",
+      "sha256": "4e577bf18fc5e0a00633cd3e775c46000028d23b1a6c99de00f2eafc7c75005c"
+    },
+    {
+      "path": "tests/demo.test.mjs",
+      "sha256": "1f14ffb08f304d0790ea42ec553d98fba5390bcaeb178f672796f801b8fa9778"
+    },
+    {
+      "path": "tests/direct/test_origincheck.py",
+      "sha256": "d319ba9cba7bef145ef954756b6e7c95a1af40aee8f3f2fae3969fb046a905b1"
+    },
+    {
+      "path": "tests/fixtures.mjs",
+      "sha256": "bdca0ee9dcb6e85e3d84684c68c1ffc1f9da8af188a3e82be04c622dd6e5c3a3"
+    },
+    {
+      "path": "tests/protocol.test.mjs",
+      "sha256": "7436f51b08a718c8f0f693d02dcf938c1eb1d478525642d3a558c06dc7c1bb91"
+    },
+    {
+      "path": "tests/service.test.mjs",
+      "sha256": "2519fc44a4f6293dff1f62b673af50c5bfdb8b2a781512f29898e257e91b064a"
+    },
+    {
+      "path": "tests/test_contract_policy.py",
+      "sha256": "7e29d13f18ecab7ddd414499a654dc172369f186fee474d7e6a67ecb60bb7e21"
+    },
+    {
+      "path": "tsconfig.json",
+      "sha256": "bcbeb294fecacc61819880b48294a81ee977ef2855cc6c392801739c8e7a2fad"
+    },
+    {
+      "path": "validation/direct-tests.json",
+      "sha256": "45e1b14cfdeb6c9d8c88c8cd67d4def39e56d8eea76d1f0090489169540987ce"
+    },
+    {
+      "path": "validation/genvm-lint.json",
+      "sha256": "f9456a78602d072bfe1ddb88096de61770eedd94fc4aa4fe02e5103381e4389a"
+    },
+    {
+      "path": "validation/local-checks.json",
+      "sha256": "902c225e1fb156a4ecac6003baa74d18f61079eb0f6443db93eadd11784a4754"
+    },
+    {
+      "path": "validation/node-tests.txt",
+      "sha256": "f389e72309f6703379566c1737cd76ab3ee2e3d0078c44fb4113afb5d3fa8e2f"
+    },
+    {
+      "path": "validation/python-policy.txt",
+      "sha256": "a368cf40768eb7cde3493962255259f1003a6a97d1414f2e03d73d2c37c0ce89"
+    },
+    {
+      "path": "validation/README.md",
+      "sha256": "fa5a945360763101a2564db158786903b4f55d3885c5addfacbf38b7513f452b"
+    },
+    {
+      "path": "validation/studio-dryrun.json",
+      "sha256": "68e7251a01f94343434d30419038aaf71caadff204c6e565c1483772e0885c3a"
+    },
+    {
+      "path": "validation/typescript.txt",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "web/origincheck.css",
+      "sha256": "0e88e7be31fdadd5454b6834a222549eddbc1926450799931284b71e335840fb"
+    },
+    {
+      "path": "web/OriginCheck.tsx",
+      "sha256": "2f848a6c7fa606b70ece4310494bf1734cd6ebf3313e211ff965a49383f93ffd"
+    }
+  ]
+}

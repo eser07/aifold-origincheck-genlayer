@@ -1,0 +1,15 @@
+{
+  "tool": "genlayer-test",
+  "toolVersion": "0.30.2",
+  "runnerBundle": "v0.6.0-rc14",
+  "sourceSha256": "de109b5fffc025e4a92c15ab9e402e79b1e9881635d28f302bbd877495f59257",
+  "status": "blocked_in_windows_fixture_setup",
+  "collectedTests": 6,
+  "passedTests": 0,
+  "setupFailures": 6,
+  "reason": "The upstream direct loader tries to unlink its temporary fd0 file while that file is open. Windows raises WinError 32 before loading the contract.",
+  "contractMethodsExecuted": false,
+  "checkerModified": false,
+  "nextStep": "Run the unmodified direct tests on Linux with the pinned tools before enabling the feature.",
+  "fullConsensusTested": false
+}
