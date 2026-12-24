@@ -174,7 +174,7 @@ class AgentGuard(gl.contract.Contract):
                 independent = assess_semantic(p,r)
                 return independent == proposed.calldata
 
-            semantic = gl.vm.run_nondet_unsafe(leader, validator)
+            semantic = gl.vm.run_nondet(leader, validator)
             # Defense in depth: only accepted well-formed outputs may be stored.
             if not valid_semantic(semantic,r):
                 fail("Invalid consensus result")

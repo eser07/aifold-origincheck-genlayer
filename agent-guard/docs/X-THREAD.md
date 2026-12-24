@@ -15,7 +15,10 @@ What happens when an agent reports a payment above its limit or to an unapproved
 Passing a rule check isn't proof of compliance. With no evidence, Agent Guard reports "Insufficient evidence." We're building toward independent GenLayer semantic assessment, not a trust badge or a financial safety guarantee.
 
 5. Testing — after local test run; include actual validation report text:
-Agent Guard development update: 46 automated local checks passed (22 contract-logic tests with a fake GenVM and 24 Node tests, including HTTP and mock SDK checks). Four browser scenarios checked. Actual GenLayer deployment and validator consensus tests are next.
+Agent Guard development update: 46 automated local checks passed (22 contract-logic tests with a fake GenVM and 24 Node tests, including HTTP and mock SDK checks). Four browser scenarios checked. Then we deployed in Studio: see the next post for real finalized results.
 
-6. Final network proof post — DO NOT PUBLISH until actual testnet results are collected:
-Agent Guard's GenLayer integration is ready for review on [verified network]. Contract: [actual address]. Example observations: [verified transaction links]. Test report: [link]. Include finality, results, known limitations and reproducible code. No fabricated evidence.
+6. Studio proof — use 04-Agent-Guard-Studio-Finalized.jpg:
+AIFOLD Agent Guard reached a real GenLayer Studio milestone: four fictional observations returned expected finalized results, including two semantic AI evaluations. Studio sandbox, not mainnet. Contract and transaction evidence: https://explorer-studio.genlayer.com/address/0xE3731697D5Dac7ad5356c501E720Aa1560F6f8C5
+
+7. Validator proof — use 05-Agent-Guard-Studio-Validator-Agreement.jpg:
+A reported payment for unfinished work was reviewed in GenLayer Studio. Three non-leader validators agreed with the leader: evidence was inconsistent with the policy. One validator remained idle after quorum. Finalized: https://explorer-studio.genlayer.com/tx/0x2f37f08bb5dbd8d223d36ee9a68d4d85bf586f66b201cc705732c3fc6afcb402

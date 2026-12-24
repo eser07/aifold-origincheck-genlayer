@@ -2,7 +2,7 @@
 
 Independent module for reviewing **reported**, not independently authenticated, agent actions against a versioned policy. This complements OriginCheck; it does not replace it or modify AIFOLD's live application.
 
-**Status:** local rule engine and HTTP API working; GenLayer contract and opt-in Studio SDK adapter authored, not deployed. Mock tests are not actual GenVM or validator consensus. Hosted browser preview executes local rules only.
+**Status:** local rule engine and HTTP API working; GenLayer contract deployed, upgraded and tested in Studio; four observations returned the expected finalized stored result, including two AI semantic evaluations. The opt-in SDK adapter still has mock-only testing. Hosted browser preview executes local rules only. See validation/studio-results.json for transactions and the compatibility failure that was fixed.
 
 ## Run without Abacus
 
@@ -29,4 +29,4 @@ No verification of actual blockchain transfers, source identity, or evidence tru
 
 ## Before launch
 
-Read docs/RELEASE.md. GenLayer deployment, real multi-validator tests, separate signer, fee budget, authentication and persistent jobs are not yet done. Do not use existing validator owner/operator keys. Keep writes disabled until all gates pass.
+Read docs/RELEASE.md. Studio development deployment and four observation tests are done. Live adapter integration, production signing, real network fee budgets, broader adversarial tests, authentication and persistent jobs are not yet done. Do not use existing validator owner/operator keys. Keep writes disabled until all gates pass.

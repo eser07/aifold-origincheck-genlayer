@@ -1,6 +1,6 @@
 # Release gates and implementation sequence
 
-Current v0.1: local preview, mock-based contract and adapter tests. No real GenLayer verdict or endorsement. User supplied record contents can be false; provenance must be independently checked in future versions.
+Current v0.1: local preview, mock-based tests, and actual Studio deployment plus four finalized stored observation results. No official endorsement. The browser preview is not connected to the deployed contract. See validation/studio-results.json. User supplied record contents can be false; provenance must be independently checked in future versions.
 
 1. Deploy to GenLayer Studio only after compiling/linting with the current supported GenVM and official SDK; pinned GenVM dependency inherited from the OriginCheck project, must be validated. Review source and deploy with a separate development writer address, not ESER validator keys. Use official testnet faucet/test assets only; no automatic fee estimation guess, no live asset operations.
 2. Register a fictional policy and confirm finalized receipt and get_policy. Prepare observation with genlayer-adapter.mjs. Verify successful receipt and exact recorded hashes.

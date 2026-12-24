@@ -27,7 +27,7 @@ class TestGuard(unittest.TestCase):
             proposed=leader()
             if not validator(Return(proposed)):raise UserError("mock disagreement")
             return proposed
-        gl.nondet.exec_prompt=prompt;gl.vm.run_nondet_unsafe=consensus
+        gl.nondet.exec_prompt=prompt;gl.vm.run_nondet=consensus
         gl.message.sender_address="owner"
         self.c=guard.AgentGuard(A);self.c.policies={};self.c.results={};self.c.observations={}
         self.p={"agentId":"agent","version":"v1","asset":"demo","maxAmount":100,"recipients":[A],"commitment":"Documented work only"}
