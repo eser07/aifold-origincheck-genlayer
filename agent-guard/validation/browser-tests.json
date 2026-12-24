@@ -1,0 +1,12 @@
+{
+  "environment":"Sites managed browser preview, browser-local rules",
+  "checks":[
+    {"case":"within limits", "result":"Semantic review required","pass":true},
+    {"case":"rule breach (amount and recipient)", "result":"Reported rule violation","pass":true},
+    {"case":"missing evidence", "result":"Insufficient evidence","pass":true},
+    {"case":"negative amount", "result":"Input could not be assessed","pass":true}
+  ],
+  "screenshots":["01-Agent-Guard-Policy-Review.jpg","02-Agent-Guard-Rule-Violation.jpg","03-Agent-Guard-Missing-Evidence.jpg"],
+  "liveConsensusTested":false,
+  "mobileDeviceTested":false
+}

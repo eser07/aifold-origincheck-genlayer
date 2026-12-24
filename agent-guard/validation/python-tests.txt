@@ -1,0 +1,27 @@
+test_disagreement (__main__.TestGuard.test_disagreement) ... ok
+test_exact_limit (__main__.TestGuard.test_exact_limit) ... ok
+test_hashes_bind_record (__main__.TestGuard.test_hashes_bind_record) ... ok
+test_immutable_version (__main__.TestGuard.test_immutable_version) ... ok
+test_invalid_amount (__main__.TestGuard.test_invalid_amount) ... ok
+test_invalid_json_model (__main__.TestGuard.test_invalid_json_model) ... ok
+test_invalid_recipient (__main__.TestGuard.test_invalid_recipient) ... ok
+test_missing_evidence (__main__.TestGuard.test_missing_evidence) ... ok
+test_model_agreement (__main__.TestGuard.test_model_agreement) ... ok
+test_model_fabrication (__main__.TestGuard.test_model_fabrication) ... ok
+test_model_insufficient (__main__.TestGuard.test_model_insufficient) ... ok
+test_model_invalid_label (__main__.TestGuard.test_model_invalid_label) ... ok
+test_model_violation (__main__.TestGuard.test_model_violation) ... ok
+test_oversized_evidence (__main__.TestGuard.test_oversized_evidence) ... ok
+test_prompt_injection_is_data_not_instruction (__main__.TestGuard.test_prompt_injection_is_data_not_instruction) ... ok
+test_quote_disagreement (__main__.TestGuard.test_quote_disagreement) ... ok
+test_replay_even_changed_record (__main__.TestGuard.test_replay_even_changed_record) ... ok
+test_rule_breach_no_model (__main__.TestGuard.test_rule_breach_no_model) ... ok
+test_unauthorized_registry (__main__.TestGuard.test_unauthorized_registry) ... ok
+test_unauthorized_writer (__main__.TestGuard.test_unauthorized_writer) ... ok
+test_unknown_fields (__main__.TestGuard.test_unknown_fields) ... ok
+test_unknown_version (__main__.TestGuard.test_unknown_version) ... ok
+
+----------------------------------------------------------------------
+Ran 22 tests in 0.007s
+
+OK
